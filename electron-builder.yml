@@ -1,0 +1,29 @@
+appId: com.screenlens.desktop
+productName: ScreenLens
+directories:
+  output: release
+files:
+  - dist/**/*
+  - electron/**/*
+  - native-host/**/*
+  - extension/**/*
+  - resources/**/*
+  - package.json
+asarUnpack:
+  - node_modules/sharp/**/*
+  - node_modules/@img/**/*
+  - electron/main/ocr.ps1
+  - native-host/**/*
+  - extension/**/*
+  - resources/**/*
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: resources/icon.png
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: false
+  createStartMenuShortcut: true

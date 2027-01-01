@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ScreenLens Bridge</title>
+    <style>
+      body {
+        width: 280px;
+        margin: 0;
+        padding: 14px;
+        background: #0f172a;
+        color: #f8fafc;
+        font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+        font-size: 13px;
+      }
+      .header {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 10px;
+      }
+      .dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 999px;
+        background: #f59e0b;
+      }
+      .dot.ok {
+        background: #10b981;
+      }
+      .dot.off {
+        background: #ef4444;
+      }
+      .title {
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .card {
+        background: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 8px;
+        padding: 10px;
+        margin-bottom: 10px;
+      }
+      .status {
+        color: #cbd5e1;
+        line-height: 1.4;
+      }
+      .id {
+        margin-top: 6px;
+        font-size: 10px;
+        color: #64748b;
+        word-break: break-all;
+      }
+      button {
+        width: 100%;
+        padding: 8px 10px;
+        border: none;
+        border-radius: 6px;
+        background: #6366f1;
+        color: white;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #4f46e5;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <div id="dot" class="dot"></div>
+      <div class="title">ScreenLens Bridge</div>
+    </div>
+    <div class="card">
+      <div id="status" class="status">Checking connection...</div>
+      <div id="extId" class="id"></div>
+    </div>
+    <button id="reconnectBtn">Reconnect to Desktop App</button>
+    <script src="popup.js"></script>
+  </body>
+</html>
